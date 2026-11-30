@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | My Smart Campus</title>
+  <link rel="stylesheet" href="sss.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">My <span>Smart</span> Campus</div>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="login.html" class="active">Login</a>
+        <a href="register.html">Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="form-page">
+    <div class="form-image">
+      <img src="C:\Users\suman\OneDrive\Desktop\bytes-to-bit-week1-smart-campus\images\WhatsApp Image 2026-11-26 at 3.10.49 PM.jpeg"
+           alt="Student login">
+    </div>
+
+    <form class="form-box" id="loginForm">
+      <h2>Student Login</h2>
+
+      <label for="loginName">Name</label>
+      <input type="text" id="loginName" placeholder="Enter your name" required>
+
+      <label for="loginPassword">Password</label>
+      <input type="password" id="loginPassword" placeholder="Enter password" required>
+
+      <button type="submit" class="btn full-width">Login</button>
+
+      <p class="form-note">
+        New user? 
+        <a href="register.html">Register here</a>
+      </p>
+
+      <p id="loginMessage" class="message"></p>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

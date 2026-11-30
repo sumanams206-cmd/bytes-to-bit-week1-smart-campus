@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | My Smart Campus</title>
+  <link rel="stylesheet" href="sss.css">
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">My <span>Smart</span> Campus</a>
+
+      <div class="nav-links">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="welcome">
+    <div class="welcome-text">
+      <h1>Welcome, <span id="userName">Student</span></h1>
+      <h2>An exciting event is coming your WAY!!!</h2>
+      <p>Department: <strong id="userDepartment">Not selected</strong></p>
+      <p>Select month and department to view announcements and events.</p>
+    </div>
+
+    <div class="welcome-image">
+      <img
+        src="C:\Users\suman\OneDrive\Desktop\bytes-to-bit-week1-smart-campus\images\WhatsApp Image 2026-11-26 at 3.10.49 PM (2).jpeg"
+        alt="Student dashboard"
+      >
+    </div>
+  </section>
+
+  <section class="filter-section">
+    <h2 class="section-title">Select Month and Department</h2>
+
+    <div class="filter-box">
+      <label for="monthSelect">Select Month</label>
+      <select id="monthSelect">
+        <option value="january">January</option>
+        <option value="february">February</option>
+        <option value="march">March</option>
+        <option value="april">April</option>
+        <option value="may">May</option>
+        <option value="june">June</option>
+        <option value="july">July</option>
+        <option value="august">August</option>
+        <option value="september">September</option>
+        <option value="october">October</option>
+        <option value="november">November</option>
+        <option value="december">December</option>
+      </select>
+
+      <label for="departmentSelect">Select Department</label>
+      <select id="departmentSelect">
+        <option value="BCA">BCA</option>
+        <option value="BCom">B.Com</option>
+        <option value="BBA">BBA</option>
+        <option value="BSc">B.Sc</option>
+        <option value="BA">BA</option>
+        <option value="MCA">MCA</option>
+        <option value="MBA">MBA</option>
+      </select>
+
+      <button id="showDetailsBtn" class="btn full-width">Show Announcements and Events</button>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">
+      Announcements for <span id="selectedMonth">January</span> -
+      <span id="selectedDepartment">BCA</span>
+    </h2>
+
+    <div class="list-grid" id="announcementList"></div>
+  </section>
+
+  <section>
+    <h2 class="section-title">
+      Events for <span id="selectedMonthEvent">January</span> -
+      <span id="selectedDepartmentEvent">BCA</span>
+    </h2>
+
+    <div class="list-grid" id="eventList"></div>
+  </section>
+
+
+  <footer>
+    <p>&copy; 2026 My Smart Campus. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
